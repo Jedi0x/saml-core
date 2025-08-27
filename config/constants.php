@@ -47,17 +47,17 @@ define('LOGOUT_URL', BASE_URL . '/logout.php');              // SLO Initiation U
 // =====================================================
 
 // Identity Provider Entity ID
-define('IDP_ENTITY_ID', 'https://app.onelogin.com/saml/metadata/7b63236d-3ce1-46e5-b496-093631b3845e');
+define('IDP_ENTITY_ID', '');
 
 // Identity Provider SSO URL
-define('IDP_SSO_URL', 'https://nocdev.onelogin.com/trust/saml2/http-post/sso/7b63236d-3ce1-46e5-b496-093631b3845e');
+define('IDP_SSO_URL', '');
 
 // Identity Provider SLO URL
-define('IDP_SLO_URL', 'https://nocdev.onelogin.com/trust/saml2/http-redirect/slo/4085804');
+define('IDP_SLO_URL', '');
 
 // Identity Provider Certificate (X.509)
 // Replace with your actual IdP certificate (without BEGIN/END lines and newlines)
-define('IDP_CERTIFICATE', 'MIID4jCCAsqgAwIBAgIUC6/qT/wloPNe5MoVM5ujZxtFajcwDQYJKoZIhvcNAQEFBQAwRzESMBAGA1UECgwJSG9ib2VUZWNoMRUwEwYDVQQLDAxPbmVMb2dpbiBJZFAxGjAYBgNVBAMMEU9uZUxvZ2luIEFjY291bnQgMB4XDTI1MDgxOTEzMzQ0MFoXDTMwMDgxOTEzMzQ0MFowRzESMBAGA1UECgwJSG9ib2VUZWNoMRUwEwYDVQQLDAxPbmVMb2dpbiBJZFAxGjAYBgNVBAMMEU9uZUxvZ2luIEFjY291bnQgMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAppYTTZxFs1IdYrsyntN2HchvjxeQY0QPDOiLbWhYJzXe6elkufwCSkf88dCgRZiLpHm+UYTsrZvrBUnSn5dRcdU8S96+Gdz2yviY5Ho+xWWufcyqaRi12WPDbruG4BXnY3teDSpnrAEYWRyv6ILQTmwjUl81zuKMf5lIcFZseH3xJ0LVrcj3S892k+oGzyFkAUaEiXb+OTPjZmIA9fC39ucNqxiZBDjbehDxywGoXZx4Ug2oHiZjxxbCAw5rkdTaMEG5icDSMXZwGbcfEAXTrkMbVuh1Hk9/G0nf87ywPCyx+dI2h1kFKHcT9EiGsMy9Fz1yXyaYJDLutUG0Trs/ewIDAQABo4HFMIHCMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFOZ+VTvbsqzb9n3/1CmWWW9esq+uMIGCBgNVHSMEezB5gBTmflU727Ks2/Z9/9QplllvXrKvrqFLpEkwRzESMBAGA1UECgwJSG9ib2VUZWNoMRUwEwYDVQQLDAxPbmVMb2dpbiBJZFAxGjAYBgNVBAMMEU9uZUxvZ2luIEFjY291bnQgghQLr+pP/CWg817kyhUzm6NnG0VqNzAOBgNVHQ8BAf8EBAMCBwAwDQYJKoZIhvcNAQEFBQADggEBAE5uBqPfNSrB0tS6/TPkezvJhFy7CEW+i7dBw/qCvPDM2M9BDd8OBHqz/QJO/1Ll0U8l0ws/X+ceNfM6wjBmmN6CrO4WrFxkn4Z9Ykb97XeYgR2VCLo9FvbjcE5i9CdEbwOWjMD/hrwehl8cFlQsCa03culnmLt2uTdvBO8RcJkcg5WtvezYdu84fmSUUSphN7yuEpAg9SKuZCCI9ahwES0+1gMKp+tf8rXIqRmuWNTB1jKLz7Jqqe7J2ndfJ+Tu7PFNC3HpOLEltmUDxhszO516ZsQ/VgQHNuubQ0WMFfcLfjrJHRH3DrfE1LhFqlYTS5DKx7kmZ5y60inoYvGdexs=');
+define('IDP_CERTIFICATE', '');
 
 // =====================================================
 // SERVICE PROVIDER SETTINGS
