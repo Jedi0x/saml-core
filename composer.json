@@ -1,0 +1,18 @@
+{
+    "name": "saml-core/php-saml-implementation",
+    "description": "SAML SSO/SLO implementation using OneLogin PHP-SAML",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "onelogin/php-saml": "^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SamlCore\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true
+    },
+    "minimum-stability": "stable"
+}

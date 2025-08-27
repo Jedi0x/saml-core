@@ -1,0 +1,66 @@
+# Dependencies
+/vendor/
+
+# Logs
+*.log
+logs/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# SSL Certificates (if stored locally)
+*.key
+*.crt
+*.pem
+*.pfx
+
+# Session files
+/tmp/
+sessions/
+
+# Cache
+cache/
+*.cache
+
+# Backup files
+*.bak
+*.backup
+
+# Config overrides (if used)
+config/local_settings.php
+config/production_settings.php
+
+# User uploads (if any)
+uploads/
+
+# Composer
+composer.phar
+
+# Node modules (if using any Node.js tools)
+node_modules/
+
+# PHP CS Fixer
+.php_cs.cache
+.php-cs-fixer.cache
